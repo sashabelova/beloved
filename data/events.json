@@ -53,6 +53,32 @@
         "Beloved Film Club is our regular film night in a relaxed pub setting, celebrating great cinema. Come on your own or bring a friend: everyone is welcome. The film starts at 7:00 PM, and we recommend arriving earlier to grab a drink or something to eat before getting comfortable. Popcorn on us 🍿"
       ],
       "updated": "2026-11-10"
+    },
+    {
+      "slug": "while-you-were-sleeping",
+      "title": "While You Were Sleeping",
+      "year": 1995,
+      "director": "Jon Turteltaub",
+      "cast": ["Sandra Bullock", "Bill Pullman", "Peter Gallagher", "Peter Boyle", "Glynis Johns", "Jack Warden"],
+      "runtime": "1 hour 43 minutes",
+      "date": "2026-12-15",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "venue": "moyletts",
+      "poster": {
+        "file": "while-you-were-sleeping.webp",
+        "width": 800,
+        "height": 1000,
+        "alt": "Beloved Film Club Christmas Edition presents While You Were Sleeping - 15 December"
+      },
+      "ticketUrl": "https://www.tickettailor.com/events/belovedfilms/2554777",
+      "seoTitle": "While You Were Sleeping Christmas Screening in Hackney | Beloved Film Club",
+      "seoDescription": "Watch While You Were Sleeping at Beloved Film Club's Christmas Edition in Hackney, London, on 15 December 2026. A free, cosy film night at Moylett's. Book tickets.",
+      "description": [
+        "Our Christmas Edition brings you the 1995 romantic comedy While You Were Sleeping, directed by Jon Turteltaub. Sandra Bullock stars as Lucy, a lonely transit worker who is mistaken for the fiancée of a man in a coma, and finds herself swept up in his warm, chaotic family over the holidays, and falling for his brother (Bill Pullman). It's a festive favourite.",
+        "Beloved Film Club is our regular film night in a relaxed pub setting, celebrating great cinema. This is a free screening. Come on your own or bring a friend: everyone is welcome. The film starts at 7:00 PM, and we recommend arriving earlier to grab a drink or something to eat before getting comfortable. Popcorn on us 🍿"
+      ],
+      "updated": "2026-12-11"
     }
   ],
   "venues": {
